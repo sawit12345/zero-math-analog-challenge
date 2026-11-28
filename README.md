@@ -54,3 +54,5 @@ Links/sources:
 - Vicencio-Jimenez et al. (2022): https://doi.org/10.3389/fnsys.2021.782781
 - Jaras et al. (2025): https://doi.org/10.1371/journal.pcbi.1013148
 - Jaras simulation code: https://github.com/Wiss/edsnn
+
+(and sorry for the bad markdown lol)
